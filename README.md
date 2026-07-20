@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://paper-trader.org/og-image.jpg" alt="Paper Trader Banner" width="100%">
+  <img src="cover.png" alt="Paper Trader Banner" width="100%">
   
   # Paper Trader: AI-Powered Market Simulator
   
