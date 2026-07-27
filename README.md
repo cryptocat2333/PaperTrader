@@ -1,7 +1,7 @@
 <div align="center">
   <img src="cover.png" alt="Paper Trader Banner" width="100%">
   
-  # Paper Trader: AI-Powered Market Simulator
+  # PaperTrader: AI-Powered Market Simulator
   
   **Practice Crypto, Stocks, Forex, Indices, and Commodities trading with real historical market data.**
 
@@ -17,13 +17,13 @@
 
 ## 📖 About This Repository
 
-This repository serves as the **Public Issue Tracker, Roadmap, and Documentation Hub** for the [Paper Trader](https://paper-trader.org) web platform. 
+This repository serves as the **Public Issue Tracker, Roadmap, and Documentation Hub** for the [PaperTrader](https://paper-trader.org) web platform. 
 
 While the core trading engine and AI backend are currently closed-source to protect our proprietary market data processing algorithms, we use this space to interact with our community, gather feedback, and track feature requests.
 
 ## 🌟 What is Paper Trader?
 
-Paper Trader is a lightning-fast, web-based market simulator designed for both novice and experienced traders to build muscle memory and test strategies without risking real money.
+PaperTrader is a lightning-fast, web-based market simulator designed for both novice and experienced traders to build muscle memory and test strategies without risking real money.
 
 ### Core Features
 
@@ -48,7 +48,7 @@ We are constantly iterating based on community feedback. Here is what we are wor
 
 Have a bug to report or a feature to request? We'd love to hear from you!
 
-1. Check the [Issues](https://github.com/your-username/paper-trader/issues) tab to see if it has already been reported.
+1. Check the [Issues](https://github.com/cryptocat2333/PaperTrader/issues) tab to see if it has already been reported.
 2. If not, open a new issue and provide as much detail as possible.
 
 ## 🤝 Community & Support
